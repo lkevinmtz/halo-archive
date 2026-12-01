@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personajes | Halo Archive</title>
+  <meta name="description" content="Los personajes más importantes del universo Halo: héroes humanos, enemigos del Covenant y los Banished, y otras entidades de la saga.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="hud-tick hud-tick--left" aria-hidden="true"></span>
+    <span class="hud-tick hud-tick--right" aria-hidden="true"></span>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">HALO<span>ARCHIVE</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primaryNav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="juegos.html">Juegos</a></li>
+          <li><a href="misiones.html">Misiones</a></li>
+          <li><a href="easter-eggs.html">Easter Eggs</a></li>
+          <li><a href="personajes.html" class="active" aria-current="page">Personajes</a></li>
+          <li><a href="armas-vehiculos.html">Armas y vehículos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <header class="page-header">
+      <div class="container">
+        <h1>Personajes de Halo</h1>
+        <p>Héroes, aliados y enemigos que dan vida al universo Halo.</p>
+      </div>
+    </header>
+
+    <section class="menu-strip">
+      <div class="menu-starfield" aria-hidden="true"></div>
+      <div class="container">
+        <div class="menu-strip-tab">
+          <span>Personajes</span>
+          <span class="key-badge" aria-hidden="true">X</span>
+        </div>
+        <h2 class="menu-strip-title">Elige una facción</h2>
+        <p class="menu-strip-subtitle">Selección de los personajes más importantes de la saga</p>
+        <nav class="mission-jump" aria-label="Ir a una facción">
+          <a href="#humanidad" class="mission-jump-link">Humanidad</a>
+          <a href="#covenant" class="mission-jump-link">Covenant y Banished</a>
+          <a href="#otros" class="mission-jump-link">Flood, Forerunners e IA</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section mission-game" id="humanidad">
+      <div class="container">
+        <div class="mission-game-head">
+          <span class="menu-strip-tab"><span>UNSC</span><span class="key-badge" aria-hidden="true">1</span></span>
+          <h2 class="mission-game-title">Humanidad</h2>
+          <p class="mission-game-meta"><span class="game-platform">United Nations Space Command</span></p>
+        </div>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/jefe-maestro.jpg" alt="Jefe Maestro" loading="lazy">
+              <span class="card-index">01</span>
+            </div>
+            <div class="card-body">
+              <h3>Jefe Maestro</h3>
+              <p class="card-meta">John-117 · Halo: CE en adelante</p>
+              <p>Supersoldado Spartan y protagonista de la saga. Lucha contra el Covenant, el Flood y los Banished para proteger a la humanidad.</p>
+              <div><span class="tag">UNSC</span><span class="tag">Spartan-II</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/cortana.jpg" alt="Cortana" loading="lazy">
+              <span class="card-index">02</span>
+            </div>
+            <div class="card-body">
+              <h3>Cortana</h3>
+              <p class="card-meta">IA · Halo: CE en adelante</p>
+              <p>Inteligencia artificial creada por la Dra. Halsey y compañera inseparable del Jefe Maestro a lo largo de toda la saga.</p>
+              <div><span class="tag">UNSC</span><span class="tag">Inteligencia artificial</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/sargento-johnson.jpg" alt="Sargento Johnson" loading="lazy">
+              <span class="card-index">03</span>
+            </div>
+            <div class="card-body">
+              <h3>Sargento Johnson</h3>
+              <p class="card-meta">Avery Johnson · Halo: CE, 2 y 3</p>
+              <p>Veterano de los marines del UNSC, duro y carismático, que acompaña al Jefe Maestro en varias de sus campañas.</p>
+              <div><span class="tag">UNSC</span><span class="tag">Marines</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/capitan-keyes.jpg" alt="Capitán Keyes" loading="lazy">
+              <span class="card-index">04</span>
+            </div>
+            <div class="card-body">
+              <h3>Capitán Keyes</h3>
+              <p class="card-meta">Jacob Keyes · Halo: CE</p>
+              <p>Capitán de la nave Pillar of Autumn. Su decisión de huir hacia Halo da inicio a los eventos del primer juego.</p>
+              <div><span class="tag">UNSC</span><span class="tag">Oficial naval</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/dra-halsey.jpg" alt="Dra. Halsey" loading="lazy">
+              <span class="card-index">05</span>
+            </div>
+            <div class="card-body">
+              <h3>Dra. Halsey</h3>
+              <p class="card-meta">Catherine Halsey · Halo 4</p>
+              <p>Científica creadora del programa SPARTAN-II y de la IA Cortana, figura clave en el origen del Jefe Maestro.</p>
+              <div><span class="tag">UNSC</span><span class="tag">Científica</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/noble-six.jpg" alt="Noble Six" loading="lazy">
+              <span class="card-index">06</span>
+            </div>
+            <div class="card-body">
+              <h3>Noble Six</h3>
+              <p class="card-meta">Halo: Reach</p>
+              <p>El sexto miembro del Equipo Noble y protagonista de Halo: Reach, que se une a la defensa del planeta Reach.</p>
+              <div><span class="tag">UNSC</span><span class="tag">Spartan-III</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mission-game section-alt" id="covenant">
+      <div class="container">
+        <div class="mission-game-head">
+          <span class="menu-strip-tab"><span>Enemigos</span><span class="key-badge" aria-hidden="true">2</span></span>
+          <h2 class="mission-game-title">Covenant y Banished</h2>
+          <p class="mission-game-meta"><span class="game-platform">Alianza alienígena y facción rebelde</span></p>
+        </div>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/el-arbitro.jpg" alt="El Árbitro" loading="lazy">
+              <span class="card-index">01</span>
+            </div>
+            <div class="card-body">
+              <h3>El Árbitro</h3>
+              <p class="card-meta">Thel ’Vadam · Halo 2 y 3</p>
+              <p>Sangheili caído en desgracia que es nombrado Árbitro. Protagoniza buena parte de Halo 2 y luego se alía con la humanidad.</p>
+              <div><span class="tag">Sangheili</span><span class="tag">Covenant</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/profeta-de-la-verdad.jpg" alt="Profeta de la Verdad" loading="lazy">
+              <span class="card-index">02</span>
+            </div>
+            <div class="card-body">
+              <h3>Profeta de la Verdad</h3>
+              <p class="card-meta">Halo 2 y 3</p>
+              <p>Uno de los líderes supremos del Covenant, la alianza alienígena enfrentada a la humanidad, y antagonista principal de la trilogía.</p>
+              <div><span class="tag">San’Shyuum</span><span class="tag">Covenant</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/tartarus.jpg" alt="Tartarus" loading="lazy">
+              <span class="card-index">03</span>
+            </div>
+            <div class="card-body">
+              <h3>Tartarus</h3>
+              <p class="card-meta">Jefe de los Brutes · Halo 2</p>
+              <p>Líder de los Brutes y comandante de la Guardia de Honor del Profeta de la Verdad. Es el rival final del Árbitro en Halo 2.</p>
+              <div><span class="tag">Jiralhanae</span><span class="tag">Covenant</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/atriox.jpg" alt="Atriox" loading="lazy">
+              <span class="card-index">04</span>
+            </div>
+            <div class="card-body">
+              <h3>Atriox</h3>
+              <p class="card-meta">Líder de los Banished · Halo Wars 2</p>
+              <p>Brute que rompe con el Covenant y funda los Banished, facción que se convierte en una gran amenaza para la humanidad.</p>
+              <div><span class="tag">Jiralhanae</span><span class="tag">Banished</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/escharum.jpg" alt="Escharum" loading="lazy">
+              <span class="card-index">05</span>
+            </div>
+            <div class="card-body">
+              <h3>Escharum</h3>
+              <p class="card-meta">Caudillo de los Banished · Halo Infinite</p>
+              <p>Líder de los Banished en Halo Infinite, que controla el anillo Zeta Halo y es el principal rival del Jefe Maestro.</p>
+              <div><span class="tag">Jiralhanae</span><span class="tag">Banished</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mission-game" id="otros">
+      <div class="container">
+        <div class="mission-game-head">
+          <span class="menu-strip-tab"><span>Otros</span><span class="key-badge" aria-hidden="true">3</span></span>
+          <h2 class="mission-game-title">Flood, Forerunners e IA</h2>
+          <p class="mission-game-meta"><span class="game-platform">Entidades antiguas y artificiales</span></p>
+        </div>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/gravemind.jpg" alt="Gravemind" loading="lazy">
+              <span class="card-index">01</span>
+            </div>
+            <div class="card-body">
+              <h3>Gravemind</h3>
+              <p class="card-meta">Flood · Halo 2 y 3</p>
+              <p>Inteligencia suprema del Flood, un parásito que consume toda forma de vida. Se comunica con el Jefe Maestro y con el Árbitro.</p>
+              <div><span class="tag">Flood</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/343-guilty-spark.jpg" alt="343 Guilty Spark" loading="lazy">
+              <span class="card-index">02</span>
+            </div>
+            <div class="card-body">
+              <h3>343 Guilty Spark</h3>
+              <p class="card-meta">Monitor · Halo: CE y Halo 3</p>
+              <p>Monitor, una IA Forerunner encargada de vigilar la Instalación 04. Su obsesión con reactivar el anillo trae problemas.</p>
+              <div><span class="tag">Forerunner</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/el-didacta.jpg" alt="El Didacta" loading="lazy">
+              <span class="card-index">03</span>
+            </div>
+            <div class="card-body">
+              <h3>El Didacta</h3>
+              <p class="card-meta">Halo 4</p>
+              <p>Antiguo comandante Forerunner y antagonista principal de Halo 4, que busca reclamar el control de la galaxia.</p>
+              <div><span class="tag">Forerunner</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/el-arma.jpg" alt="El Arma" loading="lazy">
+              <span class="card-index">04</span>
+            </div>
+            <div class="card-body">
+              <h3>El Arma</h3>
+              <p class="card-meta">Halo Infinite</p>
+              <p>IA que ayuda al Jefe Maestro en Halo Infinite. Su relación con Cortana es uno de los misterios de la campaña.</p>
+              <div><span class="tag">Inteligencia artificial</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/personajes/el-piloto.jpg" alt="El Piloto" loading="lazy">
+              <span class="card-index">05</span>
+            </div>
+            <div class="card-body">
+              <h3>El Piloto</h3>
+              <p class="card-meta">Halo Infinite</p>
+              <p>Piloto que rescata al Jefe Maestro a la deriva y se convierte en su compañero de viaje durante la campaña.</p>
+              <div><span class="tag">UNSC</span><span class="tag">Piloto</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Sitio informativo no oficial creado por fans. Halo es una marca de Microsoft y 343 Industries.</p>
+      <a href="index.html" class="btn btn-secondary btn-small">Volver a Inicio</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

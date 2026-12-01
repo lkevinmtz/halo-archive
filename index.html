@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halo Archive | Portal informativo de la saga Halo</title>
+  <meta name="description" content="Sitio informativo dedicado a la saga de videojuegos Halo: campañas, jugabilidad, personajes, armas, vehículos y más.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <span class="hud-tick hud-tick--left" aria-hidden="true"></span>
+    <span class="hud-tick hud-tick--right" aria-hidden="true"></span>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">HALO<span>ARCHIVE</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primaryNav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Inicio</a></li>
+          <li><a href="juegos.html">Juegos</a></li>
+          <li><a href="misiones.html">Misiones</a></li>
+          <li><a href="easter-eggs.html">Easter Eggs</a></li>
+          <li><a href="actividades.html">Actividades</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero-fullscreen">
+
+      <div class="hero-media" id="heroMedia">
+        <img src="img/Fondo1.jpeg" alt="" class="hero-bg is-active" data-hero-slide>
+        <img src="img/Fondo2.jpeg" alt="" class="hero-bg" data-hero-slide>
+        <img src="img/Fondo3.jpeg" alt="" class="hero-bg" data-hero-slide>
+        <img src="img/Fondo4.jpeg" alt="" class="hero-bg" data-hero-slide>
+        <img src="img/Fondo5.jpeg" alt="" class="hero-bg" data-hero-slide>
+        <div class="hero-scanlines" aria-hidden="true"></div>
+        <div class="hero-gradient"></div>
+      </div>
+
+      <div class="hero-hud" aria-hidden="true">
+        <span class="hud-corner hud-corner--tl"></span>
+        <span class="hud-corner hud-corner--tr"></span>
+        <span class="hud-corner hud-corner--bl"></span>
+        <span class="hud-corner hud-corner--br"></span>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-eyebrow">// Bienvenido al archivo</p>
+          <h1 class="hero-title">HALO</h1>
+          <p class="hero-subtitle">
+            Un anillo antiguo, una guerra interestelar y la última esperanza de la humanidad.
+          </p>
+          <div class="hero-actions">
+            <a href="#campanas" class="btn btn-primary">Explorar el universo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide-index" aria-hidden="true">
+        <span class="hero-slide-dot is-active"></span>
+        <span class="hero-slide-dot"></span>
+        <span class="hero-slide-dot"></span>
+        <span class="hero-slide-dot"></span>
+        <span class="hero-slide-dot"></span>
+      </div>
+
+      <span class="hero-scroll-cue" aria-hidden="true"></span>
+    </section>
+
+    <section class="section" id="campanas">
+      <div class="container">
+        <h2 class="section-title">Campañas de Halo</h2>
+        <p class="section-intro">
+          Algunos de los juegos principales de la saga. Consulta la sección "Juegos" para ver el listado completo.
+        </p>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/halo-ce.jpg" alt="Halo: Combat Evolved">
+              <span class="card-index">01</span>
+            </div>
+            <div class="card-body">
+              <h3>Halo: CE</h3>
+              <p>El primer juego de la saga, donde comienza el viaje del Jefe Maestro en el misterioso anillo Halo.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/halo-2.jpg" alt="Halo 2">
+              <span class="card-index">02</span>
+            </div>
+            <div class="card-body">
+              <h3>Halo 2</h3>
+              <p>Amplía el conflicto entre la humanidad y el Covenant, e introduce al Arbiter como nuevo protagonista.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/halo-3.jpg" alt="Halo 3">
+              <span class="card-index">03</span>
+            </div>
+            <div class="card-body">
+              <h3>Halo 3</h3>
+              <p>Cierra la trilogía original con una de las batallas más recordadas de toda la saga.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/halo-reach.jpg" alt="Halo: Reach">
+              <span class="card-index">04</span>
+            </div>
+            <div class="card-body">
+              <h3>Halo: Reach</h3>
+              <p>La precuela épica que narra la caída del planeta Reach y el sacrificio del Equipo Noble.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/halo-5.jpg" alt="Halo 5: Guardians">
+              <span class="card-index">05</span>
+            </div>
+            <div class="card-body">
+              <h3>Halo 5: Guardians</h3>
+              <p>El Equipo Osiris y el Equipo Azul se enfrentan en una búsqueda galáctica mientras despiertan los Guardianes.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="img/halo-infinite.jpg" alt="Halo Infinite">
+              <span class="card-index">06</span>
+            </div>
+            <div class="card-body">
+              <h3>Halo Infinite</h3>
+              <p>El regreso más reciente del Jefe Maestro, con un mundo más grande para explorar y descubrir.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">¿De qué trata Halo?</h2>
+        <p class="section-intro">
+          En Halo: Combat Evolved, el jugador controla a John-117, el Jefe Maestro, un supersoldado Spartan
+          de la humanidad. Tras huir de un ataque del Covenant, una alianza alienígena, su nave llega a un
+          enigmático anillo artificial conocido como Halo, un lugar lleno de secretos que pondrá a prueba
+          a ambos bandos del conflicto.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Jugabilidad</h2>
+        <p class="section-intro">
+          Halo es un shooter en primera persona que combina combate con una variedad de armas, uso de
+          vehículos, exploración de entornos amplios y enfrentamientos contra distintos tipos de enemigos,
+          todo ambientado en un universo de ciencia ficción militar.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Dispositivos compatibles</h2>
+        <p class="section-intro">
+          La disponibilidad varía según cada título, pero la franquicia Halo tiene presencia principalmente
+          en consolas Xbox y en PC con Windows.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Sigue explorando</h2>
+        <p class="section-intro">Descubre más contenido sobre el universo de Halo en las siguientes secciones.</p>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-body">
+              <h3>Juegos</h3>
+              <p>Todos los títulos principales de la franquicia.</p>
+              <a href="juegos.html" class="btn btn-secondary btn-small">Ver juegos</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <h3>Misiones</h3>
+              <p>Las campañas y niveles más recordados de la saga.</p>
+              <a href="misiones.html" class="btn btn-secondary btn-small">Ver misiones</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <h3>Easter Eggs</h3>
+              <p>Secretos y referencias ocultas en los juegos.</p>
+              <a href="easter-eggs.html" class="btn btn-secondary btn-small">Ver Easter Eggs</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <h3>Actividades</h3>
+              <p>Memorama UNSC y entrenamiento de puntería para PC y celular.</p>
+              <a href="actividades.html" class="btn btn-secondary btn-small">Ir a actividades</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Sitio informativo no oficial creado por fans. Halo es una marca de Microsoft y 343 Industries.</p>
+      <a href="index.html" class="btn btn-secondary btn-small">Volver a Inicio</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

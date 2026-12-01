@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 2,
+  "id": "shm-bcfcc72474494409",
+  "slug": "kirby-hd",
+  "name": "Kirby HD",
+  "category": "games",
+  "status": "ready",
+  "tickMs": 40,
+  "character": "character.json",
+  "controls": {
+    "idle": "立つ",
+    "walk": "歩く",
+    "run": "走る",
+    "jump": "ジャンプ",
+    "climb": "壁を登る",
+    "fall": "落ちる",
+    "drag": "ドラッグされる",
+    "sit": "座る"
+  },
+  "manual": [
+    {
+      "id": "pose-1",
+      "action": "立つ",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-2",
+      "action": "歩く",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-3",
+      "action": "走る",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-4",
+      "action": "猛ダッシュ",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-5",
+      "action": "座る",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-6",
+      "action": "座って見上げる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-7",
+      "action": "座ってマウスを見上げる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-8",
+      "action": "座って首が回る",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-9",
+      "action": "楽に座る",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-10",
+      "action": "足を下ろして座る",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-11",
+      "action": "足をぶらぶらさせる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-12",
+      "action": "寝そべる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-13",
+      "action": "ずりずり",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-14",
+      "action": "天井に掴まる",
+      "border": "Ceiling"
+    },
+    {
+      "id": "pose-15",
+      "action": "天井を伝う",
+      "border": "Ceiling"
+    },
+    {
+      "id": "pose-16",
+      "action": "壁に掴まる",
+      "border": "Wall"
+    },
+    {
+      "id": "pose-17",
+      "action": "壁を登る",
+      "border": "Wall"
+    },
+    {
+      "id": "pose-18",
+      "action": "IEを持って落ちる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-19",
+      "action": "IEを持って歩く",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-20",
+      "action": "IEを持って走る",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-21",
+      "action": "IEを投げる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-22",
+      "action": "ジャンプ",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-23",
+      "action": "落ちる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-24",
+      "action": "跳ねる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-25",
+      "action": "転ぶ",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-26",
+      "action": "つままれる",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-27",
+      "action": "抵抗する",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-28",
+      "action": "引っこ抜く1",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-29",
+      "action": "引っこ抜く2",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-30",
+      "action": "分裂1",
+      "border": "Floor"
+    }
+  ],
+  "preview": "images/2db11e0bd83f63e10ab272d62fc9785ee61ad778a5f54fc5c02469ac895ad08d.png",
+  "images": [
+    {
+      "path": "images/2e027bf744bda7a3973b8ac58448a52e9e1e5519606cfe3e33f1767cda43b712.png",
+      "sha256": "2e027bf744bda7a3973b8ac58448a52e9e1e5519606cfe3e33f1767cda43b712",
+      "bytes": 3256,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "path": "images/3c9f5f7e0dd1f57b726f099bbac98243c4059b862a058b5ce6bea1bbd0ac3fa1.png",
+      "sha256": "3c9f5f7e0dd1f57b726f099bbac98243c4059b862a058b5ce6bea1bbd0ac3fa1",
+      "bytes": 27719,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "images/2db11e0bd83f63e10ab272d62fc9785ee61ad778a5f54fc5c02469ac895ad08d.png",
+      "sha256": "2db11e0bd83f63e10ab272d62fc9785ee61ad778a5f54fc5c02469ac895ad08d",
+      "bytes": 10767,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/aa3db2f98ea304776b72147d420cf97456fb8c174e3088f35bf2517440b18575.png",
+      "sha256": "aa3db2f98ea304776b72147d420cf97456fb8c174e3088f35bf2517440b18575",
+      "bytes": 11417,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/bcd17cdfb871fe7f222c700cd7cbddec8370ad76320bbe81b0ab379c8ab219a1.png",
+      "sha256": "bcd17cdfb871fe7f222c700cd7cbddec8370ad76320bbe81b0ab379c8ab219a1",
+      "bytes": 10352,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/f5d18699b383c894632349fb2b5b6aba6b4acde3bed7a89e6c7042a0145635f0.png",
+      "sha256": "f5d18699b383c894632349fb2b5b6aba6b4acde3bed7a89e6c7042a0145635f0",
+      "bytes": 8766,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/12d1edc033caabcf3aba57af0c6302b0bc874417e536ebf3b655dd2a0a770981.png",
+      "sha256": "12d1edc033caabcf3aba57af0c6302b0bc874417e536ebf3b655dd2a0a770981",
+      "bytes": 9145,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/07eb05141314c6e14df36ccf516e418d504863c0f90262f5572db84ac0b774ca.png",
+      "sha256": "07eb05141314c6e14df36ccf516e418d504863c0f90262f5572db84ac0b774ca",
+      "bytes": 11300,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/2205c86c6d8d1d7fe4819fb4405b6392f809237a4e1f63dd5c94aa01395647aa.png",
+      "sha256": "2205c86c6d8d1d7fe4819fb4405b6392f809237a4e1f63dd5c94aa01395647aa",
+      "bytes": 11531,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/ba1112a70cf657e77fcf56b833b54adc409c23e320fd984d23c031c87ae15544.png",
+      "sha256": "ba1112a70cf657e77fcf56b833b54adc409c23e320fd984d23c031c87ae15544",
+      "bytes": 11339,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/b4fddaab33048e3e6bcb53ffafa0ec05b60e7edabc43aff12351861dbfb13575.png",
+      "sha256": "b4fddaab33048e3e6bcb53ffafa0ec05b60e7edabc43aff12351861dbfb13575",
+      "bytes": 11221,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/98ac493feaaca81971530a4b753f591c7fd7ff54390d156d06d50554c432b800.png",
+      "sha256": "98ac493feaaca81971530a4b753f591c7fd7ff54390d156d06d50554c432b800",
+      "bytes": 9223,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/faf92624dacb4f7e147488f880d551bf620831b82f28f15d7f0c56b4a8472d9b.png",
+      "sha256": "faf92624dacb4f7e147488f880d551bf620831b82f28f15d7f0c56b4a8472d9b",
+      "bytes": 8757,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/fd1f7cc75e87220f39a9a75eee2684b5bf3e3066ce1c78e595dbccf37f9800f0.png",
+      "sha256": "fd1f7cc75e87220f39a9a75eee2684b5bf3e3066ce1c78e595dbccf37f9800f0",
+      "bytes": 11371,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/b7dbb5f8636a1605257d30a53aa139a6d90b00f0eac9020891a1b44b07071632.png",
+      "sha256": "b7dbb5f8636a1605257d30a53aa139a6d90b00f0eac9020891a1b44b07071632",
+      "bytes": 9730,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/bc197754edd8ac5add80d8e4ddc04aaa82a86137e42e19ef48ec1d3e50fa7b87.png",
+      "sha256": "bc197754edd8ac5add80d8e4ddc04aaa82a86137e42e19ef48ec1d3e50fa7b87",
+      "bytes": 10628,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/121776d44b6f9028bbbc82a17974ccb13001933ce3594d687872fb67174a4c32.png",
+      "sha256": "121776d44b6f9028bbbc82a17974ccb13001933ce3594d687872fb67174a4c32",
+      "bytes": 12210,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/bb5dac38b80aa0bef064afbbd62515b6567c1a474a8a846135da808ef490db7a.png",
+      "sha256": "bb5dac38b80aa0bef064afbbd62515b6567c1a474a8a846135da808ef490db7a",
+      "bytes": 10617,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/a3dba0cfa03d0016f05662d0bf57ef0e1dd39244398ea9d870789d36fda5452e.png",
+      "sha256": "a3dba0cfa03d0016f05662d0bf57ef0e1dd39244398ea9d870789d36fda5452e",
+      "bytes": 10321,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/59142cd78ccc839953ec937b1a224b28c6420d081d711ede3e92a343ba1cf331.png",
+      "sha256": "59142cd78ccc839953ec937b1a224b28c6420d081d711ede3e92a343ba1cf331",
+      "bytes": 11945,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/51fd512d66bba255facea8c622a55aaec7189eb1d61dca4501665cf8e779ee04.png",
+      "sha256": "51fd512d66bba255facea8c622a55aaec7189eb1d61dca4501665cf8e779ee04",
+      "bytes": 11603,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/d47287fd3eefa69e9458f308ba3cb2c14846b6b51576aeacbf403cc1ba55fab7.png",
+      "sha256": "d47287fd3eefa69e9458f308ba3cb2c14846b6b51576aeacbf403cc1ba55fab7",
+      "bytes": 10300,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/8c6ed4141fb36cbacbcaf55d6bcaa6b0ec579607c976a44be3070d32ac9896d3.png",
+      "sha256": "8c6ed4141fb36cbacbcaf55d6bcaa6b0ec579607c976a44be3070d32ac9896d3",
+      "bytes": 10705,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/b08e518615d1ab27c300205ec6e674e26ddf4fc23c31b0a729a683592825071a.png",
+      "sha256": "b08e518615d1ab27c300205ec6e674e26ddf4fc23c31b0a729a683592825071a",
+      "bytes": 13112,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/1d9a43466a0305898043f9d79d63098853e9d8dfd2c817a2f655086adbf01888.png",
+      "sha256": "1d9a43466a0305898043f9d79d63098853e9d8dfd2c817a2f655086adbf01888",
+      "bytes": 13057,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/87acc72cabce1a756ab53b8ddd3c173b83ea4543e37730435be1d22f8be8c144.png",
+      "sha256": "87acc72cabce1a756ab53b8ddd3c173b83ea4543e37730435be1d22f8be8c144",
+      "bytes": 12602,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/3ba84333901399b54a1261377c54c24915a26c9544e958819dec737cf39f596f.png",
+      "sha256": "3ba84333901399b54a1261377c54c24915a26c9544e958819dec737cf39f596f",
+      "bytes": 12709,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/461f564d57aac5e38744a5fb5c50509d7302da0498b6bd3090eaecc8d6032344.png",
+      "sha256": "461f564d57aac5e38744a5fb5c50509d7302da0498b6bd3090eaecc8d6032344",
+      "bytes": 12260,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/7adb98ed715a7c7a86a7c150e417a9acab6c6fe012e93c39537820d31189ac8c.png",
+      "sha256": "7adb98ed715a7c7a86a7c150e417a9acab6c6fe012e93c39537820d31189ac8c",
+      "bytes": 11248,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/23bbb8bc778da84b22ac5070688f9b37cdce88ea0d919d91b334df1572dd42d7.png",
+      "sha256": "23bbb8bc778da84b22ac5070688f9b37cdce88ea0d919d91b334df1572dd42d7",
+      "bytes": 12273,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/8d1bf5a3ca471b21eaeaa8d07e2bf66ae07dccd55c2d7edfb7079ee9402b3cd9.png",
+      "sha256": "8d1bf5a3ca471b21eaeaa8d07e2bf66ae07dccd55c2d7edfb7079ee9402b3cd9",
+      "bytes": 12512,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/ea143496c3214024be964da6521a4d746dabbe1226b1c8c38db5bf241b1a80a7.png",
+      "sha256": "ea143496c3214024be964da6521a4d746dabbe1226b1c8c38db5bf241b1a80a7",
+      "bytes": 12683,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/1c726f3c5e40090c4296032d7dfeecd25ad362a59c2745cc8c610d9d8d58ee58.png",
+      "sha256": "1c726f3c5e40090c4296032d7dfeecd25ad362a59c2745cc8c610d9d8d58ee58",
+      "bytes": 13801,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/4cf37ef1a6fabf961b2bd8770e2e0a0425c7a7e830617fbf93eea4ea096d252f.png",
+      "sha256": "4cf37ef1a6fabf961b2bd8770e2e0a0425c7a7e830617fbf93eea4ea096d252f",
+      "bytes": 10996,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/1ce05519b068830573d6c77f05ca8124174fc2efe6fd64e9a7262d129c88465f.png",
+      "sha256": "1ce05519b068830573d6c77f05ca8124174fc2efe6fd64e9a7262d129c88465f",
+      "bytes": 13566,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/e0b4e2735a00d2ddf9926127db9530731dea5c154151163ad7db68d35b9ed22f.png",
+      "sha256": "e0b4e2735a00d2ddf9926127db9530731dea5c154151163ad7db68d35b9ed22f",
+      "bytes": 14094,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/36686bbe85a7e44ad59ddd4b7c3984d50127522b327a492ef96e223517d54f09.png",
+      "sha256": "36686bbe85a7e44ad59ddd4b7c3984d50127522b327a492ef96e223517d54f09",
+      "bytes": 13373,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/9812600eccbdb1f570247e554bfe5e2ea8821e495916a65568d52175fb33ec38.png",
+      "sha256": "9812600eccbdb1f570247e554bfe5e2ea8821e495916a65568d52175fb33ec38",
+      "bytes": 18302,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/252cd5b6a38668dc7495791a65a8868f83c688e1f337c2b93072239bfa268369.png",
+      "sha256": "252cd5b6a38668dc7495791a65a8868f83c688e1f337c2b93072239bfa268369",
+      "bytes": 10790,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/b47db99a6054ee537820a02a0bf921e9531e1c2ecab309cefcbecac0c48c26d9.png",
+      "sha256": "b47db99a6054ee537820a02a0bf921e9531e1c2ecab309cefcbecac0c48c26d9",
+      "bytes": 11207,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/7abd5090b84ee53d7bf94f758b87f1666a093c8c5e49a7f0230e2dcf226e14ef.png",
+      "sha256": "7abd5090b84ee53d7bf94f758b87f1666a093c8c5e49a7f0230e2dcf226e14ef",
+      "bytes": 12820,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/7beed18718327640da518a06849cf2f6925d7d92368a7b53d4495b78cad15405.png",
+      "sha256": "7beed18718327640da518a06849cf2f6925d7d92368a7b53d4495b78cad15405",
+      "bytes": 12145,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "images/d12c9af8d0d73c32fc6dc393daa9785efebe3f020ba6e68ea9f68cb8b7d451dd.png",
+      "sha256": "d12c9af8d0d73c32fc6dc393daa9785efebe3f020ba6e68ea9f68cb8b7d451dd",
+      "bytes": 10685,
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "actions": "config/actions.json",
+  "behaviors": "config/behaviors.json",
+  "counts": {
+    "frames": 130,
+    "actions": 297,
+    "behaviors": 57,
+    "animations": 36,
+    "images": 43,
+    "originalImages": 48
+  },
+  "limitations": [
+    "Native window actions have no target unless a browser platform is explicitly supplied."
+  ],
+  "notices": [
+    "notices/025add0f4e93f1f6aed9625b23f3986ef3a23c4b4ea9d3b07cdf579d056967c2.txt",
+    "notices/a5df13b85f21bcf71c4aa24183419605d4e43f2d18685b663f735a47ef932bda.txt"
+  ],
+  "legacyFolder": "classic/img/kirby-hd",
+  "legacyFormat": "shimeji-japanese",
+  "files": [
+    {
+      "path": "character.json",
+      "bytes": 61443,
+      "sha256": "354d1293728ccab41c0ef6101fb5a35d0590d913dd5b48add93985b2422550e5"
+    },
+    {
+      "path": "classic/img/kirby-hd/conf/動作.xml",
+      "bytes": 43645,
+      "sha256": "6e0e987c23aeab1feac89b84d11ae104966fec578472b6cded26bfda9ee0d776"
+    },
+    {
+      "path": "classic/img/kirby-hd/conf/行動.xml",
+      "bytes": 10149,
+      "sha256": "8696debcefe5633cfd1b554d7a50c9e91b949240d260074268437752c7b77baa"
+    },
+    {
+      "path": "classic/img/kirby-hd/icon.png",
+      "bytes": 3256,
+      "sha256": "2e027bf744bda7a3973b8ac58448a52e9e1e5519606cfe3e33f1767cda43b712"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime.png",
+      "bytes": 27719,
+      "sha256": "3c9f5f7e0dd1f57b726f099bbac98243c4059b862a058b5ce6bea1bbd0ac3fa1"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime1.png",
+      "bytes": 10767,
+      "sha256": "2db11e0bd83f63e10ab272d62fc9785ee61ad778a5f54fc5c02469ac895ad08d"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime10.png",
+      "bytes": 11417,
+      "sha256": "aa3db2f98ea304776b72147d420cf97456fb8c174e3088f35bf2517440b18575"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime11.png",
+      "bytes": 10352,
+      "sha256": "bcd17cdfb871fe7f222c700cd7cbddec8370ad76320bbe81b0ab379c8ab219a1"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime12.png",
+      "bytes": 8766,
+      "sha256": "f5d18699b383c894632349fb2b5b6aba6b4acde3bed7a89e6c7042a0145635f0"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime13.png",
+      "bytes": 9145,
+      "sha256": "12d1edc033caabcf3aba57af0c6302b0bc874417e536ebf3b655dd2a0a770981"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime14.png",
+      "bytes": 11300,
+      "sha256": "07eb05141314c6e14df36ccf516e418d504863c0f90262f5572db84ac0b774ca"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime15.png",
+      "bytes": 11531,
+      "sha256": "2205c86c6d8d1d7fe4819fb4405b6392f809237a4e1f63dd5c94aa01395647aa"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime16.png",
+      "bytes": 11339,
+      "sha256": "ba1112a70cf657e77fcf56b833b54adc409c23e320fd984d23c031c87ae15544"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime17.png",
+      "bytes": 11221,
+      "sha256": "b4fddaab33048e3e6bcb53ffafa0ec05b60e7edabc43aff12351861dbfb13575"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime18.png",
+      "bytes": 9223,
+      "sha256": "98ac493feaaca81971530a4b753f591c7fd7ff54390d156d06d50554c432b800"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime19.png",
+      "bytes": 8757,
+      "sha256": "faf92624dacb4f7e147488f880d551bf620831b82f28f15d7f0c56b4a8472d9b"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime2.png",
+      "bytes": 11371,
+      "sha256": "fd1f7cc75e87220f39a9a75eee2684b5bf3e3066ce1c78e595dbccf37f9800f0"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime20.png",
+      "bytes": 9730,
+      "sha256": "b7dbb5f8636a1605257d30a53aa139a6d90b00f0eac9020891a1b44b07071632"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime21.png",
+      "bytes": 10628,
+      "sha256": "bc197754edd8ac5add80d8e4ddc04aaa82a86137e42e19ef48ec1d3e50fa7b87"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime22.png",
+      "bytes": 12210,
+      "sha256": "121776d44b6f9028bbbc82a17974ccb13001933ce3594d687872fb67174a4c32"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime23.png",
+      "bytes": 10617,
+      "sha256": "bb5dac38b80aa0bef064afbbd62515b6567c1a474a8a846135da808ef490db7a"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime24.png",
+      "bytes": 10321,
+      "sha256": "a3dba0cfa03d0016f05662d0bf57ef0e1dd39244398ea9d870789d36fda5452e"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime25.png",
+      "bytes": 11945,
+      "sha256": "59142cd78ccc839953ec937b1a224b28c6420d081d711ede3e92a343ba1cf331"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime26.png",
+      "bytes": 11531,
+      "sha256": "2205c86c6d8d1d7fe4819fb4405b6392f809237a4e1f63dd5c94aa01395647aa"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime27.png",
+      "bytes": 11339,
+      "sha256": "ba1112a70cf657e77fcf56b833b54adc409c23e320fd984d23c031c87ae15544"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime28.png",
+      "bytes": 11339,
+      "sha256": "ba1112a70cf657e77fcf56b833b54adc409c23e320fd984d23c031c87ae15544"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime29.png",
+      "bytes": 11221,
+      "sha256": "b4fddaab33048e3e6bcb53ffafa0ec05b60e7edabc43aff12351861dbfb13575"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime3.png",
+      "bytes": 11603,
+      "sha256": "51fd512d66bba255facea8c622a55aaec7189eb1d61dca4501665cf8e779ee04"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime30.png",
+      "bytes": 10300,
+      "sha256": "d47287fd3eefa69e9458f308ba3cb2c14846b6b51576aeacbf403cc1ba55fab7"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime31.png",
+      "bytes": 10705,
+      "sha256": "8c6ed4141fb36cbacbcaf55d6bcaa6b0ec579607c976a44be3070d32ac9896d3"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime32.png",
+      "bytes": 13112,
+      "sha256": "b08e518615d1ab27c300205ec6e674e26ddf4fc23c31b0a729a683592825071a"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime33.png",
+      "bytes": 13057,
+      "sha256": "1d9a43466a0305898043f9d79d63098853e9d8dfd2c817a2f655086adbf01888"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime34.png",
+      "bytes": 12602,
+      "sha256": "87acc72cabce1a756ab53b8ddd3c173b83ea4543e37730435be1d22f8be8c144"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime35.png",
+      "bytes": 12709,
+      "sha256": "3ba84333901399b54a1261377c54c24915a26c9544e958819dec737cf39f596f"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime36.png",
+      "bytes": 12602,
+      "sha256": "87acc72cabce1a756ab53b8ddd3c173b83ea4543e37730435be1d22f8be8c144"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime37.png",
+      "bytes": 12260,
+      "sha256": "461f564d57aac5e38744a5fb5c50509d7302da0498b6bd3090eaecc8d6032344"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime38.png",
+      "bytes": 11248,
+      "sha256": "7adb98ed715a7c7a86a7c150e417a9acab6c6fe012e93c39537820d31189ac8c"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime39.png",
+      "bytes": 12273,
+      "sha256": "23bbb8bc778da84b22ac5070688f9b37cdce88ea0d919d91b334df1572dd42d7"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime4.png",
+      "bytes": 12512,
+      "sha256": "8d1bf5a3ca471b21eaeaa8d07e2bf66ae07dccd55c2d7edfb7079ee9402b3cd9"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime40.png",
+      "bytes": 12683,
+      "sha256": "ea143496c3214024be964da6521a4d746dabbe1226b1c8c38db5bf241b1a80a7"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime41.png",
+      "bytes": 13801,
+      "sha256": "1c726f3c5e40090c4296032d7dfeecd25ad362a59c2745cc8c610d9d8d58ee58"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime42.png",
+      "bytes": 10996,
+      "sha256": "4cf37ef1a6fabf961b2bd8770e2e0a0425c7a7e830617fbf93eea4ea096d252f"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime43.png",
+      "bytes": 13566,
+      "sha256": "1ce05519b068830573d6c77f05ca8124174fc2efe6fd64e9a7262d129c88465f"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime44.png",
+      "bytes": 14094,
+      "sha256": "e0b4e2735a00d2ddf9926127db9530731dea5c154151163ad7db68d35b9ed22f"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime45.png",
+      "bytes": 13373,
+      "sha256": "36686bbe85a7e44ad59ddd4b7c3984d50127522b327a492ef96e223517d54f09"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime46.png",
+      "bytes": 18302,
+      "sha256": "9812600eccbdb1f570247e554bfe5e2ea8821e495916a65568d52175fb33ec38"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime5.png",
+      "bytes": 10790,
+      "sha256": "252cd5b6a38668dc7495791a65a8868f83c688e1f337c2b93072239bfa268369"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime6.png",
+      "bytes": 11207,
+      "sha256": "b47db99a6054ee537820a02a0bf921e9531e1c2ecab309cefcbecac0c48c26d9"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime7.png",
+      "bytes": 12820,
+      "sha256": "7abd5090b84ee53d7bf94f758b87f1666a093c8c5e49a7f0230e2dcf226e14ef"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime8.png",
+      "bytes": 12145,
+      "sha256": "7beed18718327640da518a06849cf2f6925d7d92368a7b53d4495b78cad15405"
+    },
+    {
+      "path": "classic/img/kirby-hd/shime9.png",
+      "bytes": 10685,
+      "sha256": "d12c9af8d0d73c32fc6dc393daa9785efebe3f020ba6e68ea9f68cb8b7d451dd"
+    },
+    {
+      "path": "config/actions.json",
+      "bytes": 39469,
+      "sha256": "434976650e149cf8f7af16090aa6b98792cb10cfd365ae7ec976f7e9ef3d0cb8"
+    },
+    {
+      "path": "config/behaviors.json",
+      "bytes": 15766,
+      "sha256": "71fa1173bb3d5133a4923dbe3e2d41d56efde7cce1e9eb97cf2e76b045a12788"
+    },
+    {
+      "path": "images/07eb05141314c6e14df36ccf516e418d504863c0f90262f5572db84ac0b774ca.png",
+      "bytes": 11300,
+      "sha256": "07eb05141314c6e14df36ccf516e418d504863c0f90262f5572db84ac0b774ca"
+    },
+    {
+      "path": "images/121776d44b6f9028bbbc82a17974ccb13001933ce3594d687872fb67174a4c32.png",
+      "bytes": 12210,
+      "sha256": "121776d44b6f9028bbbc82a17974ccb13001933ce3594d687872fb67174a4c32"
+    },
+    {
+      "path": "images/12d1edc033caabcf3aba57af0c6302b0bc874417e536ebf3b655dd2a0a770981.png",
+      "bytes": 9145,
+      "sha256": "12d1edc033caabcf3aba57af0c6302b0bc874417e536ebf3b655dd2a0a770981"
+    },
+    {
+      "path": "images/1c726f3c5e40090c4296032d7dfeecd25ad362a59c2745cc8c610d9d8d58ee58.png",
+      "bytes": 13801,
+      "sha256": "1c726f3c5e40090c4296032d7dfeecd25ad362a59c2745cc8c610d9d8d58ee58"
+    },
+    {
+      "path": "images/1ce05519b068830573d6c77f05ca8124174fc2efe6fd64e9a7262d129c88465f.png",
+      "bytes": 13566,
+      "sha256": "1ce05519b068830573d6c77f05ca8124174fc2efe6fd64e9a7262d129c88465f"
+    },
+    {
+      "path": "images/1d9a43466a0305898043f9d79d63098853e9d8dfd2c817a2f655086adbf01888.png",
+      "bytes": 13057,
+      "sha256": "1d9a43466a0305898043f9d79d63098853e9d8dfd2c817a2f655086adbf01888"
+    },
+    {
+      "path": "images/2205c86c6d8d1d7fe4819fb4405b6392f809237a4e1f63dd5c94aa01395647aa.png",
+      "bytes": 11531,
+      "sha256": "2205c86c6d8d1d7fe4819fb4405b6392f809237a4e1f63dd5c94aa01395647aa"
+    },
+    {
+      "path": "images/23bbb8bc778da84b22ac5070688f9b37cdce88ea0d919d91b334df1572dd42d7.png",
+      "bytes": 12273,
+      "sha256": "23bbb8bc778da84b22ac5070688f9b37cdce88ea0d919d91b334df1572dd42d7"
+    },
+    {
+      "path": "images/252cd5b6a38668dc7495791a65a8868f83c688e1f337c2b93072239bfa268369.png",
+      "bytes": 10790,
+      "sha256": "252cd5b6a38668dc7495791a65a8868f83c688e1f337c2b93072239bfa268369"
+    },
+    {
+      "path": "images/2db11e0bd83f63e10ab272d62fc9785ee61ad778a5f54fc5c02469ac895ad08d.png",
+      "bytes": 10767,
+      "sha256": "2db11e0bd83f63e10ab272d62fc9785ee61ad778a5f54fc5c02469ac895ad08d"
+    },
+    {
+      "path": "images/2e027bf744bda7a3973b8ac58448a52e9e1e5519606cfe3e33f1767cda43b712.png",
+      "bytes": 3256,
+      "sha256": "2e027bf744bda7a3973b8ac58448a52e9e1e5519606cfe3e33f1767cda43b712"
+    },
+    {
+      "path": "images/36686bbe85a7e44ad59ddd4b7c3984d50127522b327a492ef96e223517d54f09.png",
+      "bytes": 13373,
+      "sha256": "36686bbe85a7e44ad59ddd4b7c3984d50127522b327a492ef96e223517d54f09"
+    },
+    {
+      "path": "images/3ba84333901399b54a1261377c54c24915a26c9544e958819dec737cf39f596f.png",
+      "bytes": 12709,
+      "sha256": "3ba84333901399b54a1261377c54c24915a26c9544e958819dec737cf39f596f"
+    },
+    {
+      "path": "images/3c9f5f7e0dd1f57b726f099bbac98243c4059b862a058b5ce6bea1bbd0ac3fa1.png",
+      "bytes": 27719,
+      "sha256": "3c9f5f7e0dd1f57b726f099bbac98243c4059b862a058b5ce6bea1bbd0ac3fa1"
+    },
+    {
+      "path": "images/461f564d57aac5e38744a5fb5c50509d7302da0498b6bd3090eaecc8d6032344.png",
+      "bytes": 12260,
+      "sha256": "461f564d57aac5e38744a5fb5c50509d7302da0498b6bd3090eaecc8d6032344"
+    },
+    {
+      "path": "images/4cf37ef1a6fabf961b2bd8770e2e0a0425c7a7e830617fbf93eea4ea096d252f.png",
+      "bytes": 10996,
+      "sha256": "4cf37ef1a6fabf961b2bd8770e2e0a0425c7a7e830617fbf93eea4ea096d252f"
+    },
+    {
+      "path": "images/51fd512d66bba255facea8c622a55aaec7189eb1d61dca4501665cf8e779ee04.png",
+      "bytes": 11603,
+      "sha256": "51fd512d66bba255facea8c622a55aaec7189eb1d61dca4501665cf8e779ee04"
+    },
+    {
+      "path": "images/59142cd78ccc839953ec937b1a224b28c6420d081d711ede3e92a343ba1cf331.png",
+      "bytes": 11945,
+      "sha256": "59142cd78ccc839953ec937b1a224b28c6420d081d711ede3e92a343ba1cf331"
+    },
+    {
+      "path": "images/7abd5090b84ee53d7bf94f758b87f1666a093c8c5e49a7f0230e2dcf226e14ef.png",
+      "bytes": 12820,
+      "sha256": "7abd5090b84ee53d7bf94f758b87f1666a093c8c5e49a7f0230e2dcf226e14ef"
+    },
+    {
+      "path": "images/7adb98ed715a7c7a86a7c150e417a9acab6c6fe012e93c39537820d31189ac8c.png",
+      "bytes": 11248,
+      "sha256": "7adb98ed715a7c7a86a7c150e417a9acab6c6fe012e93c39537820d31189ac8c"
+    },
+    {
+      "path": "images/7beed18718327640da518a06849cf2f6925d7d92368a7b53d4495b78cad15405.png",
+      "bytes": 12145,
+      "sha256": "7beed18718327640da518a06849cf2f6925d7d92368a7b53d4495b78cad15405"
+    },
+    {
+      "path": "images/87acc72cabce1a756ab53b8ddd3c173b83ea4543e37730435be1d22f8be8c144.png",
+      "bytes": 12602,
+      "sha256": "87acc72cabce1a756ab53b8ddd3c173b83ea4543e37730435be1d22f8be8c144"
+    },
+    {
+      "path": "images/8c6ed4141fb36cbacbcaf55d6bcaa6b0ec579607c976a44be3070d32ac9896d3.png",
+      "bytes": 10705,
+      "sha256": "8c6ed4141fb36cbacbcaf55d6bcaa6b0ec579607c976a44be3070d32ac9896d3"
+    },
+    {
+      "path": "images/8d1bf5a3ca471b21eaeaa8d07e2bf66ae07dccd55c2d7edfb7079ee9402b3cd9.png",
+      "bytes": 12512,
+      "sha256": "8d1bf5a3ca471b21eaeaa8d07e2bf66ae07dccd55c2d7edfb7079ee9402b3cd9"
+    },
+    {
+      "path": "images/9812600eccbdb1f570247e554bfe5e2ea8821e495916a65568d52175fb33ec38.png",
+      "bytes": 18302,
+      "sha256": "9812600eccbdb1f570247e554bfe5e2ea8821e495916a65568d52175fb33ec38"
+    },
+    {
+      "path": "images/98ac493feaaca81971530a4b753f591c7fd7ff54390d156d06d50554c432b800.png",
+      "bytes": 9223,
+      "sha256": "98ac493feaaca81971530a4b753f591c7fd7ff54390d156d06d50554c432b800"
+    },
+    {
+      "path": "images/a3dba0cfa03d0016f05662d0bf57ef0e1dd39244398ea9d870789d36fda5452e.png",
+      "bytes": 10321,
+      "sha256": "a3dba0cfa03d0016f05662d0bf57ef0e1dd39244398ea9d870789d36fda5452e"
+    },
+    {
+      "path": "images/aa3db2f98ea304776b72147d420cf97456fb8c174e3088f35bf2517440b18575.png",
+      "bytes": 11417,
+      "sha256": "aa3db2f98ea304776b72147d420cf97456fb8c174e3088f35bf2517440b18575"
+    },
+    {
+      "path": "images/b08e518615d1ab27c300205ec6e674e26ddf4fc23c31b0a729a683592825071a.png",
+      "bytes": 13112,
+      "sha256": "b08e518615d1ab27c300205ec6e674e26ddf4fc23c31b0a729a683592825071a"
+    },
+    {
+      "path": "images/b47db99a6054ee537820a02a0bf921e9531e1c2ecab309cefcbecac0c48c26d9.png",
+      "bytes": 11207,
+      "sha256": "b47db99a6054ee537820a02a0bf921e9531e1c2ecab309cefcbecac0c48c26d9"
+    },
+    {
+      "path": "images/b4fddaab33048e3e6bcb53ffafa0ec05b60e7edabc43aff12351861dbfb13575.png",
+      "bytes": 11221,
+      "sha256": "b4fddaab33048e3e6bcb53ffafa0ec05b60e7edabc43aff12351861dbfb13575"
+    },
+    {
+      "path": "images/b7dbb5f8636a1605257d30a53aa139a6d90b00f0eac9020891a1b44b07071632.png",
+      "bytes": 9730,
+      "sha256": "b7dbb5f8636a1605257d30a53aa139a6d90b00f0eac9020891a1b44b07071632"
+    },
+    {
+      "path": "images/ba1112a70cf657e77fcf56b833b54adc409c23e320fd984d23c031c87ae15544.png",
+      "bytes": 11339,
+      "sha256": "ba1112a70cf657e77fcf56b833b54adc409c23e320fd984d23c031c87ae15544"
+    },
+    {
+      "path": "images/bb5dac38b80aa0bef064afbbd62515b6567c1a474a8a846135da808ef490db7a.png",
+      "bytes": 10617,
+      "sha256": "bb5dac38b80aa0bef064afbbd62515b6567c1a474a8a846135da808ef490db7a"
+    },
+    {
+      "path": "images/bc197754edd8ac5add80d8e4ddc04aaa82a86137e42e19ef48ec1d3e50fa7b87.png",
+      "bytes": 10628,
+      "sha256": "bc197754edd8ac5add80d8e4ddc04aaa82a86137e42e19ef48ec1d3e50fa7b87"
+    },
+    {
+      "path": "images/bcd17cdfb871fe7f222c700cd7cbddec8370ad76320bbe81b0ab379c8ab219a1.png",
+      "bytes": 10352,
+      "sha256": "bcd17cdfb871fe7f222c700cd7cbddec8370ad76320bbe81b0ab379c8ab219a1"
+    },
+    {
+      "path": "images/d12c9af8d0d73c32fc6dc393daa9785efebe3f020ba6e68ea9f68cb8b7d451dd.png",
+      "bytes": 10685,
+      "sha256": "d12c9af8d0d73c32fc6dc393daa9785efebe3f020ba6e68ea9f68cb8b7d451dd"
+    },
+    {
+      "path": "images/d47287fd3eefa69e9458f308ba3cb2c14846b6b51576aeacbf403cc1ba55fab7.png",
+      "bytes": 10300,
+      "sha256": "d47287fd3eefa69e9458f308ba3cb2c14846b6b51576aeacbf403cc1ba55fab7"
+    },
+    {
+      "path": "images/e0b4e2735a00d2ddf9926127db9530731dea5c154151163ad7db68d35b9ed22f.png",
+      "bytes": 14094,
+      "sha256": "e0b4e2735a00d2ddf9926127db9530731dea5c154151163ad7db68d35b9ed22f"
+    },
+    {
+      "path": "images/ea143496c3214024be964da6521a4d746dabbe1226b1c8c38db5bf241b1a80a7.png",
+      "bytes": 12683,
+      "sha256": "ea143496c3214024be964da6521a4d746dabbe1226b1c8c38db5bf241b1a80a7"
+    },
+    {
+      "path": "images/f5d18699b383c894632349fb2b5b6aba6b4acde3bed7a89e6c7042a0145635f0.png",
+      "bytes": 8766,
+      "sha256": "f5d18699b383c894632349fb2b5b6aba6b4acde3bed7a89e6c7042a0145635f0"
+    },
+    {
+      "path": "images/faf92624dacb4f7e147488f880d551bf620831b82f28f15d7f0c56b4a8472d9b.png",
+      "bytes": 8757,
+      "sha256": "faf92624dacb4f7e147488f880d551bf620831b82f28f15d7f0c56b4a8472d9b"
+    },
+    {
+      "path": "images/fd1f7cc75e87220f39a9a75eee2684b5bf3e3066ce1c78e595dbccf37f9800f0.png",
+      "bytes": 11371,
+      "sha256": "fd1f7cc75e87220f39a9a75eee2684b5bf3e3066ce1c78e595dbccf37f9800f0"
+    },
+    {
+      "path": "notices/025add0f4e93f1f6aed9625b23f3986ef3a23c4b4ea9d3b07cdf579d056967c2.txt",
+      "bytes": 844,
+      "sha256": "025add0f4e93f1f6aed9625b23f3986ef3a23c4b4ea9d3b07cdf579d056967c2"
+    },
+    {
+      "path": "notices/a5df13b85f21bcf71c4aa24183419605d4e43f2d18685b663f735a47ef932bda.txt",
+      "bytes": 526,
+      "sha256": "a5df13b85f21bcf71c4aa24183419605d4e43f2d18685b663f735a47ef932bda"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 10767,
+      "sha256": "2db11e0bd83f63e10ab272d62fc9785ee61ad778a5f54fc5c02469ac895ad08d"
+    }
+  ],
+  "hd": {
+    "baseSha256": "6ae73f3d5ee4df11aa0b5fc123437e3d040a808bdd077b8aa2f37ccf11e38256",
+    "frames": {
+      "01a4fa9c46051ab8e0ef7804a2caf944666cd1b125c8a4cf9c98713958ff7322": "ea143496c3214024be964da6521a4d746dabbe1226b1c8c38db5bf241b1a80a7",
+      "06e917e98215e31753f9c5b5c5cd29981b614607e7edb170f3be256344ef65a9": "121776d44b6f9028bbbc82a17974ccb13001933ce3594d687872fb67174a4c32",
+      "0c59d8e94e4ddedcc21f7901596acb1dcd9fe4a0ef3192b276041cec887e96b9": "1d9a43466a0305898043f9d79d63098853e9d8dfd2c817a2f655086adbf01888",
+      "0d4a36bf0940f6e2a35658c86cc8293934be71a6efa26788d9752b8b77fdfbb9": "252cd5b6a38668dc7495791a65a8868f83c688e1f337c2b93072239bfa268369",
+      "0ea7806d74b5f358aa90e2bfdde8ce9bf63b700de1238bb763a5c4fb5064f244": "8c6ed4141fb36cbacbcaf55d6bcaa6b0ec579607c976a44be3070d32ac9896d3",
+      "1540a38e632c72438b13c5740f2827ea32018c1a73fa78539296bc39cfaad4b0": "7adb98ed715a7c7a86a7c150e417a9acab6c6fe012e93c39537820d31189ac8c",
+      "1927f37711ff68cdc986af5f004ca7bc29148d7f86448e16fcda488a51c99f7b": "f5d18699b383c894632349fb2b5b6aba6b4acde3bed7a89e6c7042a0145635f0",
+      "1cf9a290ead99e400979ab701973be91db625b1ebfaa62e9f6bc28a8f9748eed": "fd1f7cc75e87220f39a9a75eee2684b5bf3e3066ce1c78e595dbccf37f9800f0",
+      "1e59fd57e631c49ccb1748102ebd4ed866c98ad9fc782f58b6bff5536af13bd5": "9812600eccbdb1f570247e554bfe5e2ea8821e495916a65568d52175fb33ec38",
+      "32d4e4a00ddf52d7240892b58e03ef9507674def86885679553890896d8024dc": "faf92624dacb4f7e147488f880d551bf620831b82f28f15d7f0c56b4a8472d9b",
+      "3323595dbfbaa43ba35f722aebe6dde1419fb97ee11f75adb1e82686837de50e": "36686bbe85a7e44ad59ddd4b7c3984d50127522b327a492ef96e223517d54f09",
+      "3b6fd98b47eec3678ed54fe7fc360b5b0bf5bfe949431d6fd96e0d1596f3cb60": "7abd5090b84ee53d7bf94f758b87f1666a093c8c5e49a7f0230e2dcf226e14ef",
+      "3fb28174708c3e001b7d20b8364ebca7f9697aaeddb3a410d445429f19697190": "d12c9af8d0d73c32fc6dc393daa9785efebe3f020ba6e68ea9f68cb8b7d451dd",
+      "46894d818d0b00533c5af66dcfdfdd6354b0bace7a6dac2591fe40fbb342839f": "3ba84333901399b54a1261377c54c24915a26c9544e958819dec737cf39f596f",
+      "49ccd3ba13b1f55c8ccff8bd57789b71f19f19c1fc4636d61505d481939e9bb6": "2205c86c6d8d1d7fe4819fb4405b6392f809237a4e1f63dd5c94aa01395647aa",
+      "4c8ec2d933acef4b5b9f1b76fe20e7f5d2c50603bff5fe168fd1a077cad2c610": "59142cd78ccc839953ec937b1a224b28c6420d081d711ede3e92a343ba1cf331",
+      "575b8db1e6a4a2592dc183865f2f2dc60345f4f9e395c6f076a84c9833f1a464": "8d1bf5a3ca471b21eaeaa8d07e2bf66ae07dccd55c2d7edfb7079ee9402b3cd9",
+      "59eb6ddd85c1ec22d21b068cf2fd36cee43b70ad7868d319e6465b24f8c91dea": "98ac493feaaca81971530a4b753f591c7fd7ff54390d156d06d50554c432b800",
+      "64496e66141dadf998b27bf5592427c137d89895f2d9139741fd30b398196193": "1ce05519b068830573d6c77f05ca8124174fc2efe6fd64e9a7262d129c88465f",
+      "6a35d9f7d5ff371538c0beaf2158ece9ce26f4fc75318d871b4c28ccb424702b": "bcd17cdfb871fe7f222c700cd7cbddec8370ad76320bbe81b0ab379c8ab219a1",
+      "6afc7987291f64400317e4e8c2278730685d6b3ba0e4dd96b0327db746805341": "51fd512d66bba255facea8c622a55aaec7189eb1d61dca4501665cf8e779ee04",
+      "6dd757c442908b8b181ef58faf3005039ab4723c7a2d66037170588d7956e63f": "bc197754edd8ac5add80d8e4ddc04aaa82a86137e42e19ef48ec1d3e50fa7b87",
+      "72ee53d94e0f747ae1682a368f4085ee0ac5264ad168de30f3b2ddf9f8a78825": "aa3db2f98ea304776b72147d420cf97456fb8c174e3088f35bf2517440b18575",
+      "774f6ad1a521c6ebcb2fc69f42bd8eecc9470f08bb764ec375a8f8fc7712c703": "2db11e0bd83f63e10ab272d62fc9785ee61ad778a5f54fc5c02469ac895ad08d",
+      "7b5e991584061e7d623450e4ab6aa6d64cc85cfa5778408d369ed92afb87af31": "1c726f3c5e40090c4296032d7dfeecd25ad362a59c2745cc8c610d9d8d58ee58",
+      "7dd8c224501e7dc0a8744666d9672600509c22483fd4df780e339b772cc65456": "3c9f5f7e0dd1f57b726f099bbac98243c4059b862a058b5ce6bea1bbd0ac3fa1",
+      "849518ebabba75460c961c2a2b32268c5611abc988ec8d72c5105fc2aebecada": "461f564d57aac5e38744a5fb5c50509d7302da0498b6bd3090eaecc8d6032344",
+      "9bee89da9edaa61a67d11a44d50c3d71e2a0a28e15ece20cefda1bbcb2cc0c90": "b4fddaab33048e3e6bcb53ffafa0ec05b60e7edabc43aff12351861dbfb13575",
+      "9bf197cf9ebdf711634241202dbefb4f7b2f27cd8b215c12221b57878780a022": "87acc72cabce1a756ab53b8ddd3c173b83ea4543e37730435be1d22f8be8c144",
+      "a86a15a2e026126cd759760c50a6b80eb8f5404e287d9bc12fca8b3e57d8c2fc": "4cf37ef1a6fabf961b2bd8770e2e0a0425c7a7e830617fbf93eea4ea096d252f",
+      "aa1ed842cc1100525d699198d432ef6ae13d91c814f3b0defe05c87cb73a3308": "d47287fd3eefa69e9458f308ba3cb2c14846b6b51576aeacbf403cc1ba55fab7",
+      "aabf6353d87a6a70450149475d2d0b01ededf622c51e6ee44d03e56e5edd21b1": "b7dbb5f8636a1605257d30a53aa139a6d90b00f0eac9020891a1b44b07071632",
+      "ac2816f02a15f31f884db9d89d0c0575d4c9196cc8e0b6c7e19a4036a3b7c766": "e0b4e2735a00d2ddf9926127db9530731dea5c154151163ad7db68d35b9ed22f",
+      "b3ad4cfde694aeb5aca0d894eeb03ca83dfdd93e50382aabd1a7ebac9dd33103": "b08e518615d1ab27c300205ec6e674e26ddf4fc23c31b0a729a683592825071a",
+      "b877418f66d0f8744f5b1febd8d98512b1b03c46140097405a79474175816e11": "7beed18718327640da518a06849cf2f6925d7d92368a7b53d4495b78cad15405",
+      "be878b2f0ca2e63e5e9e3f5ff573ce1ca867b6a8f636d266f3f5f220b27dd905": "a3dba0cfa03d0016f05662d0bf57ef0e1dd39244398ea9d870789d36fda5452e",
+      "d08555df994b855f24bce843adfa3e26bc5274e30f2d4098370f59d6e6a5dd3e": "07eb05141314c6e14df36ccf516e418d504863c0f90262f5572db84ac0b774ca",
+      "d3876efb5372233856c2da2c5d5a352df72690b2cc4d7523acf222d23d4c831c": "bb5dac38b80aa0bef064afbbd62515b6567c1a474a8a846135da808ef490db7a",
+      "d753242f655041b4765cbec772fb7a64905cfd18495e6e2aa3a2ab8dea80e820": "2e027bf744bda7a3973b8ac58448a52e9e1e5519606cfe3e33f1767cda43b712",
+      "db5a9262b06c399d771ecd4d2b1ecce1937dbc8881e91c592492b463e2bbd205": "12d1edc033caabcf3aba57af0c6302b0bc874417e536ebf3b655dd2a0a770981",
+      "e0eec13ad05312a973e9023252a2fec9573fc55417cfa39300b0776b7ea3e991": "b47db99a6054ee537820a02a0bf921e9531e1c2ecab309cefcbecac0c48c26d9",
+      "e4ff548e1ff9c5d72401ded8e1ac20625cfded61cb99bbb60533d7006f65ebac": "23bbb8bc778da84b22ac5070688f9b37cdce88ea0d919d91b334df1572dd42d7",
+      "f267a585c83c3e5b8a644d46855de5f5cfe6cc464a8800feb589b91cc7476dcc": "ba1112a70cf657e77fcf56b833b54adc409c23e320fd984d23c031c87ae15544"
+    },
+    "method": "pixel",
+    "scale": 4
+  },
+  "provenance": {
+    "source": "https://shimeji.org/u/cwy7gsoc",
+    "credit": "tornadotasmanian",
+    "license": "Site owner-confirmed permission. Original archive notices retained."
+  }
+}

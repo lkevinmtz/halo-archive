@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividades | Halo Archive</title>
+  <meta name="description" content="Actividades interactivas de Halo Archive para PC, laptop y celular: trivia Spartan, memorama UNSC y entrenamiento de puntería.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <span class="hud-tick hud-tick--left" aria-hidden="true"></span>
+    <span class="hud-tick hud-tick--right" aria-hidden="true"></span>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">HALO<span>ARCHIVE</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primaryNav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="juegos.html">Juegos</a></li>
+          <li><a href="misiones.html">Misiones</a></li>
+          <li><a href="easter-eggs.html">Easter Eggs</a></li>
+          <li><a href="actividades.html" class="active" aria-current="page">Actividades</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section activities-section">
+      <div class="container">
+        <h1 class="section-title">Centro de Actividades Spartan</h1>
+        <p class="section-intro">
+          Pon a prueba tus conocimientos y reflejos.
+        </p>
+
+        <div class="activities-grid">
+
+          <article class="activity-panel" id="memoryPanel">
+            <h3>1. Memorama UNSC</h3>
+            <p class="activity-status" id="memoryStats">Puntos: 0 | Mejor: 0 | Intentos: 0 | Parejas: 0 / 6</p>
+            <div class="memory-board" id="memoryBoard"></div>
+            <button type="button" class="btn btn-secondary btn-small" id="memoryReset">Reiniciar tablero</button>
+          </article>
+
+          <article class="activity-panel" id="aimPanel">
+            <h3>2. Puntería Spartan</h3>
+            <p class="activity-status" id="aimStats">Puntos: 0 | Mejor: 0 | Tiempo: 15s</p>
+            <div class="target-arena" id="targetArena" aria-label="Área de entrenamiento de puntería"></div>
+            <button type="button" class="btn btn-primary btn-small" id="aimStart">Iniciar entrenamiento</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Sitio informativo no oficial creado por fans. Halo es una marca de Microsoft y 343 Industries.</p>
+      <a href="index.html" class="btn btn-secondary btn-small">Volver a Inicio</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      // 1. Memorama UNSC con imágenes de Img/ y sistema de revuelta
+      var pairs = [
+        { id: 'john117', label: 'John-117', img: 'Img/John117.jpg' },
+        { id: 'cortana', label: 'Cortana', img: 'Img/cortana.jpg' },
+        { id: 'inquisidor', label: 'Inquisidor', img: 'Img/Inquisidor.jpg' },
+        { id: 'noble6', label: 'Noble 6', img: 'Img/Noble6.jpg' },
+        { id: 'johnson', label: 'Sargento Johnson', img: 'Img/SargentoJohnson.jpg' },
+        { id: 'keyes', label: 'Capitán Keyes', img: 'Img/CapitanKeyes.jpg' }
+      ];
+      var boardEl = document.getElementById('memoryBoard');
+      var statsEl = document.getElementById('memoryStats');
+      var flipped = [], matched = 0, moves = 0, memScore = 0, lockBoard = false;
+      var memBest = parseInt(localStorage.getItem('halo_memory_best') || '0', 10);
+
+      function updateMemoryStats() {
+        statsEl.textContent = 'Puntos: ' + memScore + ' | Mejor: ' + memBest + ' | Intentos: ' + moves + ' | Parejas: ' + matched + ' / ' + pairs.length;
+      }
+
+      function shuffle(array) {
+        for (var i = array.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var temp = array[i];
+          array[i] = array[j];
+          array[j] = temp;
+        }
+        return array;
+      }
+
+      function initMemory() {
+        var deck = shuffle(pairs.concat(pairs));
+        boardEl.innerHTML = '';
+        flipped = [];
+        matched = 0;
+        moves = 0;
+        memScore = 0;
+        lockBoard = false;
+        updateMemoryStats();
+
+        deck.forEach(function (item) {
+          var card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'memory-card';
+          card.dataset.value = item.id;
+          card.setAttribute('aria-label', 'Carta oculta');
+          card.textContent = '?';
+          card.addEventListener('click', function () {
+            if (lockBoard || card.classList.contains('is-flipped') || card.classList.contains('is-matched')) return;
+            card.classList.add('is-flipped');
+            card.setAttribute('aria-label', item.label);
+            card.innerHTML = '<img src="' + item.img + '" alt="' + item.label + '" class="memory-card-img">';
+            flipped.push(card);
+
+            if (flipped.length === 2) {
+              moves++;
+              lockBoard = true;
+              var a = flipped[0], b = flipped[1];
+              if (a.dataset.value === b.dataset.value) {
+                a.classList.add('is-matched');
+                b.classList.add('is-matched');
+                matched++;
+                memScore += 100;
+                if (memScore > memBest) {
+                  memBest = memScore;
+                  localStorage.setItem('halo_memory_best', String(memBest));
+                }
+                flipped = [];
+                lockBoard = false;
+              } else {
+                memScore = Math.max(0, memScore - 10);
+                setTimeout(function () {
+                  a.classList.remove('is-flipped');
+                  b.classList.remove('is-flipped');
+                  a.setAttribute('aria-label', 'Carta oculta');
+                  b.setAttribute('aria-label', 'Carta oculta');
+                  a.textContent = '?';
+                  b.textContent = '?';
+                  flipped = [];
+                  lockBoard = false;
+                }, 650);
+              }
+              updateMemoryStats();
+            }
+          });
+          boardEl.appendChild(card);
+        });
+      }
+
+      document.getElementById('memoryReset').addEventListener('click', initMemory);
+      initMemory();
+
+      // 2. Puntería Spartan
+      var arena = document.getElementById('targetArena');
+      var aimStats = document.getElementById('aimStats');
+      var aimStart = document.getElementById('aimStart');
+      var aimPoints = 0, timeLeft = 15, aimTimer = null;
+      var aimBest = parseInt(localStorage.getItem('halo_aim_best') || '0', 10);
+      aimStats.textContent = 'Puntos: 0 | Mejor: ' + aimBest + ' | Tiempo: 15s';
+
+      function spawnTarget() {
+        arena.innerHTML = '';
+        if (timeLeft <= 0) return;
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'target-dot';
+        dot.setAttribute('aria-label', 'Objetivo');
+        dot.style.left = (15 + Math.random() * 70) + '%';
+        dot.style.top = (18 + Math.random() * 64) + '%';
+        dot.addEventListener('pointerdown', function (e) {
+          e.preventDefault();
+          aimPoints += 10;
+          if (aimPoints > aimBest) {
+            aimBest = aimPoints;
+            localStorage.setItem('halo_aim_best', String(aimBest));
+          }
+          aimStats.textContent = 'Puntos: ' + aimPoints + ' | Mejor: ' + aimBest + ' | Tiempo: ' + timeLeft + 's';
+          spawnTarget();
+        });
+        arena.appendChild(dot);
+      }
+
+      aimStart.addEventListener('click', function () {
+        clearInterval(aimTimer);
+        aimPoints = 0;
+        timeLeft = 15;
+        aimStats.textContent = 'Puntos: 0 | Mejor: ' + aimBest + ' | Tiempo: 15s';
+        spawnTarget();
+        aimTimer = setInterval(function () {
+          timeLeft--;
+          aimStats.textContent = 'Puntos: ' + aimPoints + ' | Mejor: ' + aimBest + ' | Tiempo: ' + timeLeft + 's';
+          if (timeLeft <= 0) {
+            clearInterval(aimTimer);
+            arena.innerHTML = '';
+            aimStats.textContent = '¡Tiempo! Puntuación final: ' + aimPoints + ' | Mejor: ' + aimBest;
+          }
+        }, 1000);
+      });
+    })();
+  </script>
+</body>
+</html>

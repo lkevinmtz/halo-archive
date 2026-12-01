@@ -1,0 +1,5 @@
+Kirby | Shimejis.org high-resolution edition
+Original ZIP SHA-256: 6ae73f3d5ee4df11aa0b5fc123437e3d040a808bdd077b8aa2f37ccf11e38256
+Artwork: tornadotasmanian | Site owner-confirmed permission. Original archive notices retained.
+Image treatment: pixel; 4x per dimension.
+The classic edition has proportionally scaled sprite anchors. In a runtime that displays sprites at their native size, the mascot may appear larger. To retain the original size, use the standard ZIP or a browser client that supports the spriteScale field.
